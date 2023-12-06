@@ -1,0 +1,4 @@
+Founded in 1967, Hyundai Motor Company has consistently led the way in automotive technology. Since then, the company has been producing cost-effective vehicles focused on delivering remarkable performance. Hyundai’s extensive vehicle lineup spans across various segments, including sedans, SUVs, and hatchbacks.
+
+Fast-forward to today, following the ever-changing trend and climate conditions, the South Korean automaker has made substantial investments in low-emission gasoline engines, hydrogen fuel cells, and electric vehicles. In 2016, Hyundai introduced the IONIQ, the world’s first car to offer three distinct electrified powertrains.
+[https://us.congthucvatly.com/10-reasons-why-the-hyundai-santa-fe-plug-in-hybrid-is-worth-every-penny/](https://us.congthucvatly.com/10-reasons-why-the-hyundai-santa-fe-plug-in-hybrid-is-worth-every-penny/)
