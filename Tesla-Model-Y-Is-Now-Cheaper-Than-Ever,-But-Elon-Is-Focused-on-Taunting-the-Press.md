@@ -1,0 +1,4 @@
+Tesla this week quietly introduced a cheaper, rear-wheel drive variant of the popular Model Y SUV. It starts at $43,990 with a 260-mile range, a similar price-to-range ratio as the Model 3 sedan ($40,240, 272-mile range) but with a larger cabin.
+
+Combined with the $7,500 federal tax credit, issued during annual taxes for qualified buyers, that brings the price down to $36,490. In other words, it’s a steal, though without all-wheel drive capabilities it’s primarily a tech-filled suburban cruiser for errands and commuting. 
+[https://us.congthucvatly.com/tesla-model-y-is-now-cheaper-than-ever-but-elon-is-focused-on-taunting-the-press/](https://us.congthucvatly.com/tesla-model-y-is-now-cheaper-than-ever-but-elon-is-focused-on-taunting-the-press/)
