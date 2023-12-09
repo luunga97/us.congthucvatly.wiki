@@ -1,0 +1,3 @@
+When it comes to buying an affordable car, there are several factors that you should consider before making a decision. One of the most important factors is the condition of the vehicle. You want to ensure that the car you are buying is in good condition and will last you for many years.
+Another essential factor to consider is the price of the vehicle. You want to ensure you get a good deal and not overpay for the car. In 2022, the average price of a new vehicle in the United States was approximately $48,681.
+[https://us.congthucvatly.com/20-most-affordable-cars-to-buy-in-america-in-2023/](https://us.congthucvatly.com/20-most-affordable-cars-to-buy-in-america-in-2023/)
