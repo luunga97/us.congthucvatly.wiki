@@ -1,0 +1,2 @@
+The pickup truck world is being turned upside down by an onslaught of new hybrid and electric trucks entering the market. These new hybrid pickup trucks promise improved fuel mileage, more power, and much better emissions. By that same token, the newly added electric trucks bring several new zero-emissions models with excellent driving ranges and power to the mix.
+[https://us.congthucvatly.com/10-hybrid-and-electric-trucks-to-watch-out-for-in-2024/](https://us.congthucvatly.com/10-hybrid-and-electric-trucks-to-watch-out-for-in-2024/)
