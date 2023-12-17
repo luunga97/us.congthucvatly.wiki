@@ -1,0 +1,2 @@
+If you are in the market for a new car, you may be torn between getting a loan and paying cash. While getting a loan could mean driving off the lot in the car of your dreams, you will be stuck making payments for some time. However, using cash to buy a car won’t help improve your credit, and you could wipe out your savings or be forced to settle for an unreliable vehicle.
+[https://us.congthucvatly.com/what-to-know-about-auto-loan-debt/](https://us.congthucvatly.com/what-to-know-about-auto-loan-debt/)
