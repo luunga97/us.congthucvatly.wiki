@@ -1,0 +1,2 @@
+Maybe you don’t need your car anymore because you moved to an area where public transportation is more convenient and cheaper. Or maybe you want to switch it for another one, or your new job is giving you a company vehicle. And perhaps the reason is that you just can’t afford the payments anymore.
+[https://us.congthucvatly.com/want-to-get-rid-of-your-car-but-still-owe-more-than-its-worth-5-things-you-can-do-to-come-out-even/](https://us.congthucvatly.com/want-to-get-rid-of-your-car-but-still-owe-more-than-its-worth-5-things-you-can-do-to-come-out-even/)
