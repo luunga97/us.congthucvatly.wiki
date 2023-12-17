@@ -1,0 +1,4 @@
+Another notable trend is the rise in average car payments. According to an industry report from Edmunds, the average new car payment in Q3 2023 reached $736 per month – a 4.6% increase over a year earlier.
+
+In addition to the rise in the average payment, there has also been a significant increase in car payments that far exceed that average. In July, Experian reported that three times as many people were paying more than $1,000 per month towards an auto loan in April 2023 than were doing so in 2019.
+[https://us.congthucvatly.com/can-the-auto-finance-market-avoid-a-debt-crisis-industry-experts-weigh-in-on-alarming-signs-of-instability-national/](https://us.congthucvatly.com/can-the-auto-finance-market-avoid-a-debt-crisis-industry-experts-weigh-in-on-alarming-signs-of-instability-national/)
