@@ -1,0 +1,3 @@
+Buying a car is a far more popular choice than leasing — in the second quarter of 2023, only 21% of all new vehicles were leased, according to Experian. But that doesn’t mean buying is the best option for everyone.
+When it comes to overall cost, buying a car is the cheaper way to go. But for some car shoppers, saving money down the line isn’t the main goal. If you’re more concerned with reducing your upfront costs or lowering your maintenance expenses, or if you just prefer driving new cars with state-of-the-art technology, leasing might meet your driving needs.
+[https://us.congthucvatly.com/should-i-lease-or-buy-a-car/](https://us.congthucvatly.com/should-i-lease-or-buy-a-car/)
