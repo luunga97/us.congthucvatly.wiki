@@ -1,0 +1,3 @@
+While car prices are evening out, they still remain quite high. New cars averaged $47,936 in October 2023, according to Kelly Blue Book. That’s still 21 percent higher than the same month in 2020. With car prices this high, rebates can be a helpful way to save.
+Rebates give you money back on your purchase, which will lower your total loan amount. However, manufacturers and dealers structure their incentives differently. Before signing buying a new car, be sure the rebate will actually save you money.
+[https://us.congthucvatly.com/how-do-car-rebates-work-and-how-do-you-get-one/](https://us.congthucvatly.com/how-do-car-rebates-work-and-how-do-you-get-one/)
